@@ -1,0 +1,41 @@
+//{{NO_DEPENDENCIES}}
+// Microsoft Visual C++ 生成的包含文件。
+// 由 ScenesEditor.rc 使用
+//
+#define IDR_MAINFRAME					128
+#define IDD_SCENESEDITOR_DIALOG				102
+#define IDD_DLG_SCENEITEMEDIT           129
+#define IDC_SCENESET_ALLSCENELIST       1092
+#define IDC_SCENESET_LISTNAME           1093
+#define IDC_SCENESET_BTNCLOSE           1095
+#define IDC_SCENESET_ITEMAPP            1096
+#define IDC_SCENESET_ITEMBAK            1097
+#define IDC_SCENESET_BTNNEW             1098
+#define IDC_SCENESET_BTNCOPY            1099
+#define IDC_SCENESET_BTNDEL             1100
+#define IDC_SCENESET_APPLIST            1101
+#define IDC_SCENESET_BAKLIST            1102
+#define IDC_SCENESET_ADDITEM            1103
+#define IDC_SCENESET_DELITEM            1104
+#define IDC_SCENESET_LABELITEMVAL       1105
+#define IDC_SCENESET_EDITITEMVAL        1106
+#define IDC_SCENESET_SCENENAME          1107
+#define IDC_SCENESET_EDIT_SCENENAME     1108
+#define IDC_SCENESET_LIST_SCENECLASSIFY 1109
+#define IDC_SCENESET_CMB_CLASSIFY       1110
+#define IDC_SCENEEDIT_BTN_OK            1111
+#define IDC_SCENEEDIT_BTNCANCEL         1112
+#define IDC_SCENESET_BTNEDIT            1113
+#define IDC_SCENESET_EDIT_LABELDESC     1116
+
+// 新对象的下一组默认值
+//
+#ifdef APSTUDIO_INVOKED
+#ifndef APSTUDIO_READONLY_SYMBOLS
+
+#define _APS_NEXT_RESOURCE_VALUE	130
+#define _APS_NEXT_CONTROL_VALUE		1117
+#define _APS_NEXT_SYMED_VALUE		101
+#define _APS_NEXT_COMMAND_VALUE		32771
+#endif
+#endif
